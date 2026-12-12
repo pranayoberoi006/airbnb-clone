@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js build outputs
+.next/
+frontend/.next/
+frontend/out/
+dist/
+build/
+
+# Python virtual environments & cache
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+frontend/.env*
+backend/.env*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
